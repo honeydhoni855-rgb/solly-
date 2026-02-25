@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sorry mine cyndaquil💕</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 50%, #fecfef 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow-x: hidden;
+        }
+
+        .container {
+            text-align: center;
+            padding: 40px 20px;
+            max-width: 600px;
+            width: 100%;
+        }
+
+        .heart {
+            font-size: 80px;
+            animation: heartbeat 1.5s ease-in-out infinite;
+            display: inline-block;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+
+        .heart:hover {
+            transform: scale(1.2);
+        }
+
+        @keyframes heartbeat {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+        }
+
+        h1 {
+            color: #e91e63;
+            font-size: 2.5em;
+            margin: 20px 0;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .subtitle {
+            color: #c2185b;
+            font-size: 1.2em;
+            margin-bottom: 30px;
+        }
+
+        .message-box {
+            background: white;
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 10px 40px rgba(233, 30, 99, 0.2);
+            margin-bottom: 30px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .message-box::before {
+            content: '🌸';
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            font-size: 30px;
+        }
+
+        .message-box::after {
+            content: '🌸';
+            position: absolute;
+            bottom: 10px;
+            right: 10px;
+            font-size: 30px;
+        }
+
+        .message {
+            color: #555;
+            font-size: 1.1em;
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+
+        .pookie-name {
+            color: #e91e63;
+            font-weight: bold;
+            font-size: 1.3em;
+        }
+
+        .flowers {
+            font-size: 40px;
+            margin: 20px 0;
+            animation: sway 2s ease-in-out infinite;
+        }
+
+        @keyframes sway {
+            0%, 100% { transform: rotate(-5deg); }
+            50% { transform: rotate(5deg); }
+        }
+
+        .btn {
+            background: linear-gradient(45deg, #e91e63, #ff5722);
+            color: white;
+            border: none;
+            padding: 15px 40px;
+            font-size: 1.2em;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 20px rgba(233, 30, 99, 0.4);
+            margin: 10px;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(233, 30, 99, 0.5);
+        }
+
+        .btn:active {
+            transform: translateY(0);
+        }
+
+        .btn-secondary {
+            background: linear-gradient(45deg, #9c27b0, #e91e63);
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        .apology-message {
+            background: linear-gradient(135deg, #fff5f5, #ffeef4);
+            border-radius: 20px;
+            padding: 30px;
+            margin-top: 20px;
+            animation: fadeIn 0.5s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .apology-message h2 {
+            color: #e91e63;
+            margin-bottom: 15px;
+        }
+
+        .apology-message p {
+            color: #666;
+            line-height: 1.8;
+        }
+
+        .floating-hearts {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            overflow: hidden;
+            z-index: -1;
+        }
+
+        .floating-heart {
+            position: absolute;
+            font-size: 20px;
+            animation: floatUp 4s ease-in-out infinite;
+            opacity: 0.6;
+        }
+
+        @keyframes floatUp {
+            0% {
+                transform: translateY(100vh) rotate(0deg);
+                opacity: 0;
+            }
+            10% {
+                opacity: 0.6;
+            }
+            90% {
+                opacity: 0.6;
+            }
+            100% {
+                transform: translateY(-100vh) rotate(360deg);
+                opacity: 0;
+            }
+        }
+
+        .sparkle {
+            position: absolute;
+            width: 10px;
+            height: 10px;
+            background: gold;
+            border-radius: 50%;
+            animation: sparkle 1.5s ease-in-out infinite;
+        }
+
+        @keyframes sparkle {
+            0%, 100% { transform: scale(0); opacity: 0; }
+            50% { transform: scale(1); opacity: 1; }
+        }
+
+        .photo-frame {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 5px solid white;
+            margin: 20px auto;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, #ff9a9e, #fecfef);
+            font-size: 60px;
+        }
+
+        .countdown {
+            font-size: 1.5em;
+            color: #e91e63;
+            margin: 20px 0;
+        }
+
+        .progress-bar {
+            width: 100%;
+            height: 10px;
+            background: #f0f0f0;
+            border-radius: 10px;
+            margin: 20px 0;
+            overflow: hidden;
+        }
+
+        .progress-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #e91e63, #ff5722);
+            border-radius: 10px;
+            transition: width 0.5s ease;
+        }
+
+        @media (max-width: 480px) {
+            h1 {
+                font-size: 2em;
+            }
+            
+            .message-box {
+                padding: 20px;
+            }
+            
+            .btn {
+                padding: 12px 30px;
+                font-size: 1em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="floating-hearts" id="floatingHearts"></div>
+
+    <div class="container">
+        <div class="photo-frame">👩🏻‍🦰</div>
+        
+        <div class="heart" onclick="showApology()">💕</div>
+        
+        <h1>Hey Pookie! 💕</h1>
+        
+        <p class="subtitle">I have something important to tell you...</p>
+
+        <div class="message-box">
+            <div class="flowers">🌸💐🌺🌷🌹</div>
+            <p class="message">
+                Dear my <span class="pookie-name">beautiful suar</span>,
+                <br><br>
+                thik h mana glti kr diya kishan ka naam leke uske liye sorry , baki nakhre toh dekho aapke
+                Can we talk again?. 💕
+            </p>
+            <div class="flowers">🌸💐🌺🌷🌹</div>
+        </div>
+
+        <div id="apologySection" class="hidden">
+            <div class="apology-message">
+                <h2>😘 I'm Really Solly!</h2>
+                <p>
+                    I know I made a mistake,jo ki itni badi bhi mistake nhi h but thik hai 😒😋
+                    <br><br>
+                    Please forgive me? try krunga next time se nhi bolu 😝
+                    <br><br>
+                    Will you give me another chance? 💕
+                </p>
+            </div>
+
+            <div class="countdown" id="countdown"></div>
+            
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill" style="width: 0%"></div>
+            </div>
+
+            <button class="btn" onclick="forgiveMe()">I Forgive You 💕</button>
+            <button class="btn btn-secondary" onclick="needTime()">Need Some Time 🥺</button>
+        </div>
+
+        <div id="forgivenSection" class="hidden">
+            <div class="apology-message">
+                <h2>🎉 YAY! Thank You!</h2>
+                <p>
+                    Thank you for forgiving me, babes! 💕
+                    <br><br>
+                    You're the best! I promise to be more careful with your heart. 
+                    Let's go get some ice cream or watch movies together! 🍦🎬
+                    <br><br>
+                    love you yr😘
+                </p>
+            </div>
+            <div class="flowers">🎉💖🎊🥳💖</div>
+        </div>
+
+        <div id="timeSection" class="hidden">
+            <div class="apology-message">
+                <h2>😅I Understand...</h2>
+                <p>
+                    Take all the time you need,suar. 💕
+                    <br><br>
+                    I'll be here waiting, thinking about how to make it up to you.
+                    Just know that I'm truly sorry and I value our bakchodi
+                    <br><br>
+                   ye le gili puchi😚😂
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Create floating hearts
+        function createFloatingHearts() {
+            const container = document.getElementById('floatingHearts');
+            const hearts = ['💕', '💖', '💗', '💓', '💝', '🌸', '🌺', '🌷'];
+            
+            for (let i = 0; i < 20; i++) {
+                const heart = document.createElement('div');
+                heart.className = 'floating-heart';
+                heart.innerHTML = hearts[Math.floor(Math.random() * hearts.length)];
+                heart.style.left = Math.random() * 100 + '%';
+                heart.style.animationDelay = Math.random() * 4 + 's';
+                heart.style.animationDuration = (Math.random() * 2 + 3) + 's';
+                container.appendChild(heart);
+            }
+        }
+
+        // Show apology section
+        function showApology() {
+            const section = document.getElementById('apologySection');
+            section.classList.remove('hidden');
+            section.scrollIntoView({ behavior: 'smooth' });
+            
+            // Animate progress bar
+            let width = 0;
+            const progress = setInterval(() => {
+                if (width >= 100) {
+                    clearInterval(progress);
+                } else {
+                    width++;
+                    document.getElementById('progressFill').style.width = width + '%';
+                }
+            }, 30);
+
+            // Start countdown
+            startCountdown();
+        }
+
+        // Countdown timer
+        function startCountdown() {
+            let count = 5;
+            const countdownEl = document.getElementById('countdown');
+            
+            const timer = setInterval(() => {
+                countdownEl.textContent = `Opening my heart in ${count}... 💕`;
+                count--;
+                
+                if (count < 0) {
+                    clearInterval(timer);
+                    countdownEl.textContent = '💕 My heart is open for you! 💕';
+                }
+            }, 1000);
+        }
+
+        // Forgive me action
+        function forgiveMe() {
+            document.getElementById('apologySection').classList.add('hidden');
+            document.getElementById('forgivenSection').classList.remove('hidden');
+            document.getElementById('forgivenSection').scrollIntoView({ behavior: 'smooth' });
+            
+            // Create celebration effect
+            createCelebration();
+        }
+
+        // Need time action
+        function needTime() {
+            document.getElementById('apologySection').classList.add('hidden');
+            document.getElementById('timeSection').classList.remove('hidden');
+            document.getElementById('timeSection').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Celebration effect
+        function createCelebration() {
+            const colors = ['💕', '💖', '💗', '🎉', '🎊', '🌸', '🌺'];
+            
+            for (let i = 0; i < 50; i++) {
+                setTimeout(() => {
+                    const confetti = document.createElement('div');
+                    confetti.style.cssText = `
+                        position: fixed;
+                        font-size: 30px;
+                        left: ${Math.random() * 100}vw;
+                        top: -50px;
+                        animation: fall ${Math.random() * 2 + 2}s linear forwards;
+                        z-index: 1000;
+                        pointer-events: none;
+                    `;
+                    confetti.textContent = colors[Math.random() * colors.length | 0];
+                    document.body.appendChild(confetti);
+                    
+                    setTimeout(() => confetti.remove(), 4000);
+                }, i * 100);
+            }
+        }
+
+        // Add fall animation
+        const style = document.createElement('style');
+        style.textContent = `
+            @keyframes fall {
+                to {
+                    transform: translateY(100vh) rotate(720deg);
+                    opacity: 0;
+                }
+            }
+        `;
+        document.head.appendChild(style);
+
+        // Initialize
+        createFloatingHearts();
+    </script>
+</body>
+</html>
